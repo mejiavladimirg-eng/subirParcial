@@ -1,0 +1,45 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.titulo{
+    background-color: rgb(144, 98, 41);
+    grid-area: titulo;
+    border: 1px solid black;
+    text-align: center;
+}
+.centro{
+    background-color: rgb(192, 178, 124);
+    grid-area: centro;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas:
+    "direc conte conte conte fotito";
+    border: 1px solid black;
+    height: 300px;
+    
+}
+.footer{
+    background-color: rgb(41, 177, 177);
+    grid-area: footer;
+    border: 1px solid black;
+    text-align: center;
+}
+.direc{
+    grid-area: direc;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    
+}
+.conte{
+    grid-area: conte;
+    border: 1px solid black;
+}
+.fotito{
+    grid-area: fotito;
+    border: 1px solid black;
+}
